@@ -1,0 +1,24 @@
+0 verbose cli /Users/saiswaroop.thonda/.nvm/versions/node/v22.13.0/bin/node /Users/saiswaroop.thonda/.nvm/versions/node/v22.13.0/bin/npm
+1 info using npm@10.9.2
+2 info using node@v22.13.0
+3 silly config load:file:/Users/saiswaroop.thonda/.nvm/versions/node/v22.13.0/lib/node_modules/npm/npmrc
+4 silly config load:file:/Users/saiswaroop.thonda/Documents/poc/reactnative/1/demo1/mycooks/mycooks/.npmrc
+5 silly config load:file:/Users/saiswaroop.thonda/.npmrc
+6 silly config load:file:/Users/saiswaroop.thonda/.nvm/versions/node/v22.13.0/etc/npmrc
+7 verbose title npm run ios
+8 verbose argv "run" "ios" "--cache" "clean"
+9 verbose logfile logs-max:10 dir:/Users/saiswaroop.thonda/Documents/poc/reactnative/1/demo1/mycooks/mycooks/clean/_logs/2025-07-08T02_54_57_850Z-
+10 verbose logfile /Users/saiswaroop.thonda/Documents/poc/reactnative/1/demo1/mycooks/mycooks/clean/_logs/2025-07-08T02_54_57_850Z-debug-0.log
+11 silly logfile done cleaning log files
+12 http fetch GET 200 https://registry.npmjs.org/npm 223ms
+13 verbose cwd /Users/saiswaroop.thonda/Documents/poc/reactnative/1/demo1/mycooks/mycooks
+14 verbose os Darwin 24.4.0
+15 verbose node v22.13.0
+16 verbose npm  v10.9.2
+17 notice
+17 notice New [31mmajor[39m version of npm available! [31m10.9.2[39m -> [34m11.4.2[39m
+17 notice Changelog: [34mhttps://github.com/npm/cli/releases/tag/v11.4.2[39m
+17 notice To update run: [4mnpm install -g npm@11.4.2[24m
+17 notice  { force: true, [Symbol(proc-log.meta)]: true }
+18 verbose exit 0
+19 info ok

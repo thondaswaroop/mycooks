@@ -1,0 +1,4 @@
+/Users/saiswaroop.thonda/Documents/poc/reactnative/1/demo1/mycooks/mycooks/android/app/.cxx/Debug/575w1259/x86_64/CMakeFiles/_CMakeLTOTest-CXX/bin/CMakeFiles/foo.dir
+/Users/saiswaroop.thonda/Documents/poc/reactnative/1/demo1/mycooks/mycooks/android/app/.cxx/Debug/575w1259/x86_64/CMakeFiles/_CMakeLTOTest-CXX/bin/CMakeFiles/boo.dir
+/Users/saiswaroop.thonda/Documents/poc/reactnative/1/demo1/mycooks/mycooks/android/app/.cxx/Debug/575w1259/x86_64/CMakeFiles/_CMakeLTOTest-CXX/bin/CMakeFiles/edit_cache.dir
+/Users/saiswaroop.thonda/Documents/poc/reactnative/1/demo1/mycooks/mycooks/android/app/.cxx/Debug/575w1259/x86_64/CMakeFiles/_CMakeLTOTest-CXX/bin/CMakeFiles/rebuild_cache.dir

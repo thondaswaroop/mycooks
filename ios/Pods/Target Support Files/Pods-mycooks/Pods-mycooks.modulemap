@@ -1,0 +1,6 @@
+module Pods_mycooks {
+  umbrella header "Pods-mycooks-umbrella.h"
+
+  export *
+  module * { export * }
+}
